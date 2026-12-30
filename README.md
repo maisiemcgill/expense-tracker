@@ -1,23 +1,23 @@
+
 # Expense Tracker
 
-A web application built with HTML, CSS and JavaScript that allows users to record and review their income and expenses.
-
-## Overview
-
-This project demonstrates my front-end development skills and my ability to use JavaScript to create an interactive application for managing financial records.
+A simple expense tracking application built using HTML, CSS and JavaScript. It allows users to record income and expenses, view transactions and keep track of totals.
 
 ## Features
 
-- Record income and expenses.
-- Review recorded financial transactions.
-- Display financial information in an organised interface.
-- Interact with the application to manage entries.
+- Add income and expense entries.
+- Record transaction dates, descriptions and amounts.
+- Filter transactions by income, expenses or view all.
+- Automatically calculate totals.
+- Delete individual transactions.
+- Save entries using browser local storage.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
+- Local Storage
 
 ## Live Demo
 
@@ -29,10 +29,4 @@ This project demonstrates my front-end development skills and my ability to use 
 
 ## What I Learned
 
-Through this project, I developed my understanding of JavaScript functionality, handling user input and updating information within a web interface. I also practised using HTML and CSS to structure and style an interactive application.
-
-## Future Improvements
-
-- Add more detailed income and expense summaries.
-- Improve input validation and error messages.
-- Further improve the responsive design and user experience.
+This project helped me develop my JavaScript knowledge, particularly working with user input, handling data, calculating totals and updating webpage content. I also gained experience using local storage to retain information in the browser.
